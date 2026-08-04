@@ -29,6 +29,7 @@ export const metadata: Metadata = {
     "NestJS developer",
     "Veryunreal",
     "frontend engineer Ilorin",
+    "frontend engineer",
     "hire React developer",
   ],
 
